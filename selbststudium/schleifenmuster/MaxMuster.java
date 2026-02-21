@@ -1,0 +1,21 @@
+package selbststudium.schleifenmuster;
+
+public class MaxMuster {
+    public static int max(int[] a) {
+        int max = a[0];
+        for (int i = 1; i < a.length; i++) {
+            if(a[i] > max) {
+                max = a[i];
+            }
+        }
+        return max;
+    }
+    public static void main (String[] args){
+        int [] a = {3,5, 2, 7 ,4, 5, 3,};
+       int result = max(a);
+       System.out.println("Max: " + result);
+
+    }
+}
+
+
